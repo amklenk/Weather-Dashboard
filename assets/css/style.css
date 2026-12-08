@@ -90,32 +90,5 @@ header {
   background-color: rgba(0, 212, 255, 1);
 }
 
-/*styling for uvi*/
-#low-uv {
-  background: rgba(63, 195, 128, 1);
-  border-radius: 5px;
-}
-
-#mod-uv {
-  background: rgba(9, 9, 121, 0.7);
-  border-radius: 3px;
-}
-
-#high-uv {
-  background: rgba(255, 255, 159, 1);
-  border-radius: 3px;
-}
-
-#vhigh-uv {
-  background: rgba(250, 190, 88, 1);
-  border-radius: 3px;
-}
-
-#extreme-uv {
-  background: rgba(242, 38, 19, 0.7);
-  border-radius: 3px;
-}
-/*end uvi styling*/
-
 /*main end*/
 
